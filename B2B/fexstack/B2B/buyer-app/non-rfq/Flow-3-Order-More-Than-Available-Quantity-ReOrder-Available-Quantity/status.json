@@ -1,0 +1,22 @@
+{
+  "context": {
+    "domain": "ONDC:RET10",
+    "location": {
+      "city": { "code": "std:080" },
+      "country": { "code": "IND" }
+    },
+    "action": "status",
+    "version": "2.0.2",
+    "bap_id": "preprod.fexstack.com",
+    "bap_uri": "https://preprod.fexstack.com/",
+    "transaction_id": "89eed60e-8a71-40d4-ab91-cd249ded46f0",
+    "message_id": "75506320-b5ae-4c35-bab2-b1408bee57fc",
+    "timestamp": "2025-10-09T06:35:39.878Z",
+    "ttl": "PT30S",
+    "bpp_id": "ondcpreprodb2b.rapidor.co",
+    "bpp_uri": "https://ondcpreprodb2b.rapidor.co/v1/ondc/seller"
+  },
+  "message": {
+    "order_id": "444508"
+  }
+}

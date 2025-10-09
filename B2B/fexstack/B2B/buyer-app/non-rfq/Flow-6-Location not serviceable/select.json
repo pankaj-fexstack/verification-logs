@@ -1,0 +1,67 @@
+{
+  "context": {
+    "domain": "ONDC:RET10",
+    "location": {
+      "city": { "code": "std:080" },
+      "country": { "code": "IND" }
+    },
+    "action": "select",
+    "version": "2.0.2",
+    "bap_id": "preprod.fexstack.com",
+    "bap_uri": "https://preprod.fexstack.com/",
+    "transaction_id": "d143c467-4b58-472f-a210-a7a80cbd5390",
+    "message_id": "7d7a1302-5003-448f-a491-6e08aeaf3342",
+    "timestamp": "2025-10-09T10:00:28.861Z",
+    "ttl": "PT30S",
+    "bpp_id": "ondcpreprodb2b.rapidor.co",
+    "bpp_uri": "https://ondcpreprodb2b.rapidor.co/v1/ondc/seller"
+  },
+  "message": {
+    "order": {
+      "provider": {
+        "id": "20567c15-13fa-4d98-be49-9e8dfdae039c",
+        "locations": [{ "id": "L1" }]
+      },
+      "items": [
+        {
+          "id": "dairy003",
+          "location_ids": ["L1"],
+          "fulfillment_ids": ["1"],
+          "quantity": { "selected": { "count": 1 } },
+          "add_ons": [],
+          "tags": []
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": "1",
+          "type": "Delivery",
+          "stops": [
+            {
+              "type": "end",
+              "location": {
+                "gps": "26.9154576,75.8189817",
+                "address": "Pankaj Sharma, padmaUpadhya Layout, Mutharayana Nagar, Gnana Bharathi Bengaluru, Karnataka, 560053, India. Contact Number: 8892307028",
+                "area_code": "302001",
+                "city": { "name": "Bengaluru" },
+                "country": { "code": "IND" },
+                "state": { "name": "Karnataka" }
+              },
+              "contact": { "phone": "8892307028" }
+            }
+          ]
+        }
+      ],
+      "payments": [{ "type": "ON-FULFILLMENT" }],
+      "tags": [
+        {
+          "descriptor": { "code": "buyer_id" },
+          "list": [
+            { "descriptor": { "code": "buyer_id_code" }, "value": "gst" },
+            { "descriptor": { "code": "buyer_id_no" }, "value": "29AFJFS4237D1ZU" }
+          ]
+        }
+      ]
+    }
+  }
+}
